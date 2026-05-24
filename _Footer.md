@@ -1,12 +1,13 @@
-## 📝 Notas
+---
 
-- Este projeto segue o método **Top-Down Recursive Descent** sem backtracking
-- A gramática é **LL(1)** - parsing preditivo
-- Implementação em **C puro** (C99)
-- Compatível com **GCC** e **Clang**
+📚 **Compilador C Simplificado** | 🎓 **ISPTEC** | 📅 **2025/2026** | 👨‍💻 **Jofre Jaime Jamuinda Mutumbungo**
+
+**Disciplina:** Compiladores | **Professor:** André Filemon | **Deadline:** 20-05-2026 | **Defesa:** 21-05-2026
 
 ---
 
-**Última Atualização:** 24-05-2026  
-**Versão da Wiki:** 1.0  
-**Status:** 🚧 Em Construção
+[🏠 Home](Home) • [📖 Lexer](Lexer) • [🌳 Parser](Parser) • [📋 Gramática](Syntactic-Grammar) • [👤 Manual Usuário](Manual-Usuario) • [👨‍💻 Manual Programador](Manual-Programador)
+
+---
+
+**Última Atualização:** 24-05-2026 | **Versão:** 1.0 | **Status:** 🚧 Em Construção

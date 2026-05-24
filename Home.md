@@ -1,4 +1,4 @@
- 📚 Wiki - Compilador C Simplificado
+# 📚 Wiki - Compilador C Simplificado
 
 **Projeto Acadêmico - ISPTEC**  
 **Disciplina:** Compiladores  
