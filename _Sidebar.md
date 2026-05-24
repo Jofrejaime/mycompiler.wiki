@@ -37,7 +37,7 @@
 
 ### 🔗 Links Rápidos
 
-- [GitHub Repo](https://github.com/username/Compiladores)
+- [GitHub Repo](https://github.com/jofrejaime/mycompiler)
 - [README](../README.md)
 
 ---
